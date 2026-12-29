@@ -15,17 +15,17 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VHBeautifyKit",
-            url: "https://github.com/vhall/VH_Beautify_SPM/releases/download/1.5.10/VHBeautifyKit.xcframework.zip",
-            checksum: "1cfa8cfd925112c3cf7e370e9210b0fc34e7d47c68b45878a9906b94d84804f2"
+            url: "https://github.com/vhall/VH_Beautify_SPM/releases/download/1.5.11/VHBeautifyKit.xcframework.zip",
+            checksum: "d7a1dbd7e0d6a67b560354624e96265cc587f8584ab8134b1abe9359f647f1d5"
         ),
         .binaryTarget(
             name: "VHBFURender",
-            url: "https://github.com/vhall/VH_Beautify_SPM/releases/download/1.5.10/VHBFURender.xcframework.zip",
-            checksum: "9e5e6ebb0fd343a6afe907e857d413cc139d2cfcfbc8a13b188f1831235cac76"
+            url: "https://github.com/vhall/VH_Beautify_SPM/releases/download/1.5.11/VHBFURender.xcframework.zip",
+            checksum: "8efbb9a60eb831b00bdf1b3dba404fbe70972430524d802a09ee8242e697e847"
         ),
         .binaryTarget(
             name: "FURenderKit",
-            url: "https://github.com/vhall/VH_Beautify_SPM/releases/download/1.5.10/FURenderKit.xcframework.zip",
+            url: "https://github.com/vhall/VH_Beautify_SPM/releases/download/1.5.11/FURenderKit.xcframework.zip",
             checksum: "bee519ac6cd04cc0313e842ae0de64a2ca76dbf6ce78d7ecab0a5f8cf75a800c"
         ),
         .target(
