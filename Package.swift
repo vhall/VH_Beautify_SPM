@@ -15,13 +15,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VHBeautifyKit",
-            url: "https://github.com/vhall/VH_Beautify_SPM/releases/download/1.5.11/VHBeautifyKit.xcframework.zip",
-            checksum: "d7a1dbd7e0d6a67b560354624e96265cc587f8584ab8134b1abe9359f647f1d5"
+            url: "https://github.com/vhall/VH_Beautify_SPM/releases/download/1.5.12/VHBeautifyKit.xcframework.zip",
+            checksum: "61784ab27d34c743a2180f2224c886087c265a001a029fa76e0fa439d0db5ce8"
         ),
         .binaryTarget(
             name: "VHBFURender",
-            url: "https://github.com/vhall/VH_Beautify_SPM/releases/download/1.5.11/VHBFURender.xcframework.zip",
-            checksum: "8efbb9a60eb831b00bdf1b3dba404fbe70972430524d802a09ee8242e697e847"
+            url: "https://github.com/vhall/VH_Beautify_SPM/releases/download/1.5.12/VHBFURender.xcframework.zip",
+            checksum: "2c6d09b1d35cbcb2c57725066cbbc05c510cce94fe8f68bc2b540767161b3299"
         ),
         .binaryTarget(
             name: "FURenderKit",
